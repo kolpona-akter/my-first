@@ -3,6 +3,9 @@ var price = 35;
 price += 10; //price = price +10;
 console.log(price);
 
+
+
+
 var fridge = 3500;
 //fridge = fridge - 1000;
 fridge -= 1000;
